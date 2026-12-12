@@ -1,4 +1,4 @@
-# git-practical-3
+# Project Version A
 
 Practice project for Git branching and Pull Requests.
 
