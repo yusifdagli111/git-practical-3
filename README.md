@@ -1,4 +1,4 @@
-# git-practical-3
+# Project Version B
 
 Practice project for Git branching and Pull Requests.
 
